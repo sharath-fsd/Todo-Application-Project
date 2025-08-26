@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import Shop from "./Shop";
+
 import { CiTrash } from "react-icons/ci";
 import { LiaEditSolid } from "react-icons/lia";
 import { IoIosSave } from "react-icons/io";
